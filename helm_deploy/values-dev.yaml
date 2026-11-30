@@ -29,3 +29,7 @@ generic-service:
     HMPPS_AUTH_URL: "https://sign-in-dev.hmpps.service.justice.gov.uk/auth"
     HMPPS_FINANCE_API_URL: "https://prison-api-dev.prison.service.justice.gov.uk"
     HMPPS_PIN_PHONE_API: "https://pin-phone-dev.prison.service.justice.gov.uk"
+    DPR_DB_PASSWORD:
+      secretKeyRef:
+        name: rds-postgresql-instance-output
+        key: DPR_DB_PASSWORD

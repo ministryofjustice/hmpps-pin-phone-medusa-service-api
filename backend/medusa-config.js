@@ -106,6 +106,12 @@ module.exports = defineConfig({
         ],
       },
     },
+    {
+      resolve: './src/modules/db-custom-role',
+      definition: {
+        isQueryable: true,
+      },
+    },
   ],
   admin: {
     disable: process.env.DISABLE_MEDUSA_ADMIN === 'true',
